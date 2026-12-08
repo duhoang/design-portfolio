@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import Cta from '../components/Cta';
 
 export default function Home() {
@@ -27,7 +28,8 @@ export default function Home() {
         — Du Hoang
       </div>
       <div className="links">
-        <Cta to="/work/unity-xr">Design Portfolio</Cta>
+        <Cta to="/work/pandora">Design Portfolio</Cta>
+        <Link to="/ai-apps">My AI Apps</Link>
         <a href="mailto:du.hoang@gmail.com" target="_blank" rel="noreferrer">
           Email
         </a>

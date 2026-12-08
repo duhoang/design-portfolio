@@ -326,6 +326,17 @@ a, a:visited {
 
 }
 
+.pandora {
+  width: 80%;
+  max-width: 485px;
+  aspect-ratio: 7.8/1;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-image: url(/img/UxG_light.svg);
+  display: block;
+}
+
 @media (prefers-color-scheme: dark) {
   html, body {
     background: var(--bg-color-dark);
@@ -334,6 +345,10 @@ a, a:visited {
 
   .page-nav span, a.cta span {
     background-color: white !important;
+  }
+
+  .pandora {
+    background-image: url(/img/UxG.svg);
   }
 
   a.cta {
@@ -513,5 +528,136 @@ iframe {
   }
   100% {
     transform: rotate(180deg) translateX(0);
+  }
+}
+
+/* My AI Apps page */
+.ai-apps {
+  margin: 64px auto;
+  padding: 0 24px;
+}
+
+.ai-apps .text {
+  margin: 96px auto 48px;
+  text-align: center;
+}
+
+.ai-apps .text h1 {
+  margin-bottom: 48px;
+}
+
+.ai-app-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.ai-app {
+  width: 100%;
+  max-width: 360px;
+  box-sizing: border-box;
+  padding: 20px 16px 24px;
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+}
+
+.ai-app-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 0 8px;
+}
+
+.ai-app-header h2 {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-top: 4px;
+}
+
+.ai-app-header p {
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.ai-app-icon {
+  width: 80px;
+  height: 80px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--border-color);
+}
+
+.ai-app-icon.round {
+  border-radius: 100%;
+}
+
+.ai-app-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.ai-app-shot {
+  aspect-ratio: 1 / 1;
+  margin: 24px 0;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.ai-app-shot:empty {
+  border: 1px dashed var(--border-color);
+}
+
+.ai-app-shot img {
+  height: 100%;
+  min-width: 0;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+.ai-app-link {
+  display: block;
+  font-size: 14px;
+  text-align: center;
+  color: var(--color-gray);
+}
+
+.inline-logo {
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  fill: currentColor;
+}
+
+.ai-app-header .inline-logo {
+  margin-right: 4px;
+  width: 10px;
+}
+
+.ai-app-link .inline-logo {
+  margin-right: 6px;
+}
+
+.ai-app-link[href]:hover {
+  text-decoration: underline;
+}
+
+@media (prefers-color-scheme: dark) {
+  .ai-app,
+  .ai-app-shot:empty {
+    border-color: var(--border-color-dark);
+  }
+
+  .ai-app-link,
+  .ai-app-link:visited {
+    color: var(--color-gray-dark);
   }
 }
