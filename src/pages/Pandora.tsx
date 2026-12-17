@@ -30,7 +30,7 @@ export default function Pandora() {
         <div className="cell">
           <CellImage src="/img/pandora-2.png" />
         </div>
-        <div className="cell" style={{ display: 'flex', alignItems: 'center' }}>
+        <div className="cell">
           <CellImage src="/img/pandora-3.png" />
         </div>
         <div className="cell">

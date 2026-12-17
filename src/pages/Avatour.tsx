@@ -41,7 +41,7 @@ export default function Avatour() {
         <div className="cell">
           <CellImage src="/img/avatour-1b.png" />
         </div>
-        <div className="cell" style={{ display: 'flex', alignItems: 'center' }}>
+        <div className="cell">
           <CellImage src="/img/avatour-photo.jpg" />
         </div>
         <div className="cell">

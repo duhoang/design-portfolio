@@ -37,7 +37,7 @@ export default function UnityXR() {
       </div>
       <div
         className="grid triple-rand"
-        style={{ gridTemplateColumns: '0.412fr 0.32fr 0.28fr', marginBottom: 8 }}
+        style={{ gridTemplateColumns: '0.412fr 0.32fr 0.28fr'}}
       >
         <div className="cell">
           <CellImage src="/img/meta-browser.png" />
@@ -47,7 +47,7 @@ export default function UnityXR() {
         </div>
         <div className="cell">
           <CellImage src="/img/compresource.png" />
-          <div style={{ marginTop: 8 }}>
+          <div>
             <CellImage src="/img/unity-sample.png" />
           </div>
         </div>

@@ -13,7 +13,7 @@ export default function MapD() {
         <div className="cell">
           <CellImage className="bordered" src="/img/mapd-chart-editor.png" />
         </div>
-        <div className="cell" style={{ display: 'flex', alignItems: 'center' }}>
+        <div className="cell">
           <CellImage className="bordered" src="/img/mapd-dashboard.png" />
         </div>
       </div>

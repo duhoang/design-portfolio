@@ -202,8 +202,6 @@ a, a:visited {
   grid-template-columns: 0.2fr 0.2fr 0.2fr 0.2fr 0.2fr;
   grid-template-rows: auto auto;
   column-gap: 8px;
-  row-gap: 8px;
-  margin: 8px 0;
 }
 
 .cell {
