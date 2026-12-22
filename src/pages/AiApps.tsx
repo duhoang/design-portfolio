@@ -49,10 +49,10 @@ const APPS: AiApp[] = [
     tagline: 'Customizable AI Friend',
     icon: '/img/AppIcon-LilBudd.png',
     screenshots: ['/img/lilbudd-screen1.png', '/img/lilbudd-screen2.png'],
-    storeLabel: 'Play Store',
-    store: 'play',
-    storeUrl: '', // TODO: Play Store link
-    roundIcon: true,
+    storeLabel: 'AppStore',
+    store: 'apple',
+    storeUrl: 'https://apps.apple.com/us/app/lilbudd/id6848777885', // TODO: Play Store link
+    roundIcon: false,
   },
 ];
 
